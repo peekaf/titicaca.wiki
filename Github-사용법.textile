@@ -3,8 +3,11 @@
 
 
 1.왜 'pull request' 일까? 
-내 레파지토리에 반영하기 위해서 올리는 작업은 push 인데... (from **me** to repository)
-다른 사람이 내 레파지토리에 반영해 달라는 요청은 pull request 임 (from another to my **repository**)
+내 레파지토리에 반영하기 위해서 올리는 작업은 push 인데... (from me to repository)
+다른 사람이 내 레파지토리에 반영해 달라는 요청은 pull request 임 (from another to my repository)
+
+다른 사람이 밀어넣어(push) 달라는 요청이 아니고, 내 레파지토리로 땡겨 달라(pull)는 요청(request)인가 봄
+영어라서 사람이 주어가 아니고 레파지토리가 주어라서 그런가 봄...
 
 
 redis repository 포크
